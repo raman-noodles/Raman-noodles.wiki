@@ -14,9 +14,21 @@ The shoyu Juypter notebook is the starting point. It will walk you through (usin
 
 # Step 2 - Run 'spectrafit'
 Now that data has been defined and imported the next step is to [wrangle the data](https://en.wikipedia.org/wiki/Data_wrangling). To do this the following is done: 
-1. X
+1. Import from other data source (example excel for experimental data)
+  * [Python notebook for importing spectra that are in a Microsoft Excel format](https://github.com/raman-noodles/Raman-noodles/blob/master/examples/import_excel.ipynb)
 
-2. Y 
+2. Unit check - make sure units are the same
 
-This is outlined in steps in the spectrafit_example juypter notebook. 
-### [LInk to the spectrafit Juypter Notebook](https://github.com/raman-noodles/Raman-noodles/blob/master/examples/spectrafit_example.ipynb)
+2. Baseline subtraction
+ * The baseline subtraction method was a polynomial function
+ * Future work includes making this tool more robust
+ * Experimental data from the supercritical water gasification reactor is already baseline subtracted, as such, this was used for only the NIST IR spectra data
+
+3. Curve fit and parameter description
+  * PeakUtils was used for this with a [Cauchy–Lorentz distribution](https://en.wikipedia.org/wiki/Cauchy_distribution) for the example in the Juypter notebook, but can also be easily changed for a [Gaussian distribution](https://en.wikipedia.org/wiki/Normal_distribution) and [Voigt distribution](https://en.wikipedia.org/wiki/Voigt_profile)
+
+These steps are shown in the spectrafit_example juypter notebook. 
+### [Link to the spectrafit Juypter Notebook](https://github.com/raman-noodles/Raman-noodles/blob/master/examples/spectrafit_example.ipynb)
+
+# Step 3 - Run 'peakidentiffy'
+Now the data has been uniformly formatted and 
