@@ -7,4 +7,4 @@ Speaking of detailed wikis... here's a list of them, their names are *hopefully*
 (if you read the 'ReadMe.md' or not 😜)
 
 * [Project Background and Motivation](https://github.com/raman-noodles/Raman-noodles/wiki/Project-Background-and-Motivation)
-* [Full walk through example of Raman Noodle suite using experimental Raman spectroscopy data](https://github.com/raman-noodles/Raman-noodles/wiki/Example-of-Raman-Noodle-Use) 
+* [Full walk through example of Raman Noodle suite using experimental Raman spectroscopy data](https://github.com/raman-noodles/Raman-noodles/wiki/Full-Example-of-Raman-Noodle-Suite) 
