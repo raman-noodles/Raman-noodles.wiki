@@ -1,6 +1,6 @@
 # Introduction
 To walk you through the full Raman Noodle suite of tools and show the robustness of the tools applied to Raman **and** Infrared spectra we built tools that can take generic, in this case open source Infrared spectra from the NIST WebBook database and perform analysis. 
-  * Regarding the use case of experimental data we have included in the repository with an example data set of (open source) experimental Raman spectra data collected from a supercritical water gasification reactor.
+  * Regarding the use case of experimental data we have included in the repository with an example data set of (open source) experimental Raman spectra data collected from a supercritical water gasification reactor - a Juypter notebook example, raw data in Microsoft Excel format, and individual output images can be found in the `Raman-noodles/development` folder [linked here](https://github.com/raman-noodles/Raman-noodles/tree/master/development). In the same folder has been included the _old_ method of baseline subtraction by the group in Matlab script format and formating the file in `Raman-noodles/development/MatlabCode` [linked here](https://github.com/raman-noodles/Raman-noodles/tree/master/development/MatlabCode)
 
 
 <img width="790" alt="Screen Shot 2019-03-20 at 3 34 29 PM" src="https://user-images.githubusercontent.com/40575244/54723756-e0dd8d80-4b25-11e9-9c35-05df8cb5da83.png">
@@ -47,11 +47,11 @@ These steps are shown in the spectrafit_example juypter notebook.
 ### [Link to the spectrafit Juypter Notebook](https://github.com/raman-noodles/Raman-noodles/blob/master/examples/spectrafit_example.ipynb)
 
 # Step 3 - Run 'peakidentiffy'
-Now the data has been uniformly formatted and 5 identifiers have been defined for each peak in the spectra. 
+Now the data has been uniformly formatted and 5 identifiers have been defined for each peak in the spectra. The final step is to identify the peaks. This is done currently by using the x-position (wavelength, cm^-1) of literature values for the component, and then comparing to what our `spectrafit` code has determined. Once components in a ‘testing’ dataset mixture are identified the next step is to take a ‘training’ dataset location and share with the user the Euclidean distance between the two datasets. For this software if a peak location is more then ±10 cm-1 from the literature values the confidence that the peak represents the compound is zero. This range was set from experimental considerations.
 
+Below is an image example that is output to the user showing the peak identified in their spectra of CO2, and the literature values of where the peak should be.
 
-
-
+<img width="350" alt="Screen Shot 2019-03-21 at 1 31 18 PM" src="https://user-images.githubusercontent.com/40575244/54783081-b3541b00-4bdd-11e9-9f9b-fefcd0082654.png"> 
 
 
 
