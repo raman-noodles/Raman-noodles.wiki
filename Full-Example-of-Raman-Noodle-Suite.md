@@ -51,8 +51,13 @@ Now the data has been uniformly formatted and 5 identifiers have been defined fo
 
 Below is an image example that is output to the user showing the peak identified in their spectra of CO2, and the literature values of where the peak should be.
 
+### Full mixture spectra
+<img width="500" alt="Screen Shot 2019-03-21 at 1 34 16 PM" src="https://user-images.githubusercontent.com/40575244/54783265-2bbadc00-4bde-11e9-9258-1c4da13ace00.png">
+
+### Zoom in of full mixture spectra with peak distance shown
 <img width="350" alt="Screen Shot 2019-03-21 at 1 31 18 PM" src="https://user-images.githubusercontent.com/40575244/54783081-b3541b00-4bdd-11e9-9f9b-fefcd0082654.png"> 
 
+### [Link to the peakidentify Juypter Notebook](https://github.com/raman-noodles/Raman-noodles/blob/master/examples/peakidentify_example.ipynb)
 
-
-
+# 💥 👏 
+Now you are all set to sit at the table and consume all the Raman or Instant Raman (IR) -_pun intended_ - spectra data your heart (or stomach) desires! 🍜 
